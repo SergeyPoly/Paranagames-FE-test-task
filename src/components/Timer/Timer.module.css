@@ -1,0 +1,5 @@
+.border_transition {
+    transition-property: border-color, background-color, backdrop-filter;
+    transition-duration: 0.2s;
+    transition-timing-function: ease-in-out;
+}

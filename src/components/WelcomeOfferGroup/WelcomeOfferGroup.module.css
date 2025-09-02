@@ -1,0 +1,39 @@
+@keyframes oscillate_1 {
+    0% { transform: translateY(0) translateX(0); }
+    50% { transform: translateY(-5px) translateX(-2px); }
+    100% { transform: translateY(0) translateX(0); }
+}
+
+@keyframes oscillate_2 {
+    0% { transform: translateY(0) translateX(0); }
+    50% { transform: translateY(-3px) translateX(5px); }
+    100% { transform: translateY(0) translateX(0); }
+}
+
+@keyframes oscillate_3 {
+    0% { transform: translateY(0) translateX(0); }
+    50% { transform: translateY(-7px) translateX(3px); }
+    100% { transform: translateY(0) translateX(0); }
+}
+
+@keyframes oscillate_4 {
+    0% { transform: translateY(0) translateX(0); }
+    50% { transform: translateY(5px) translateX(3px); }
+    100% { transform: translateY(0) translateX(0); }
+}
+
+.coin_1 {
+    animation: oscillate_1 2s ease-in-out infinite;
+}
+
+.coin_2 {
+    animation: oscillate_2 2s ease-in-out infinite;
+}
+
+.coin_3 {
+    animation: oscillate_3 2s ease-in-out infinite;
+}
+
+.coin_4 {
+    animation: oscillate_4 2s ease-in-out infinite;
+}
