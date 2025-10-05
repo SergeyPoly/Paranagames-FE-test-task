@@ -1,4 +1,5 @@
 # Implementation of a Ready-Made Animation and UI Elements for Lunaland Casino
+[Task requirements](https://docs.google.com/document/d/1VQgb4rZRF4ci1J9bjCcNvwAYAh-mJ36rHT_jJLuzBks/edit?usp=sharing)
 
 ### Getting Started
 Follow these steps to get the application up and running on your local machine.
